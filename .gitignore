@@ -1,0 +1,10 @@
+# Ignore dataset
+train/
+test/
+valid/
+
+# Ignore system files
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.DS_Store
